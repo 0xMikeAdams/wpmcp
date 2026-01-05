@@ -6,7 +6,7 @@
 
 # WPMCP - WordPress Model Context Protocol Plugin
 
-A WordPress plugin that exposes WordPress content through the Model Context Protocol (MCP), enabling AI assistants and other MCP-compatible tools to access and interact with WordPress posts, pages, and custom post types in a structured, secure manner.
+A WordPress plugin that exposes WordPress content through the Model Context Protocol (MCP), enabling AI agents and other MCP-compatible tools to access and interact with WordPress posts, pages, and custom post types in a structured, secure manner.
 
 ## Features
 
